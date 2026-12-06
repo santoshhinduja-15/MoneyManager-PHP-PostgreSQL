@@ -6,7 +6,6 @@ MoneyManager is a full-stack personal expense tracking application that helps us
 - User Registration and Login
 - Secure password hashing
 - Session-based authentication
-- CSRF protection
 - Change Password functionality
 - User-specific data access
 - Case-insensitive unique usernames
@@ -108,7 +107,6 @@ MoneyManager uses PHP-based RESTful API endpoints to handle authentication, tran
 - Passwords are securely hashed using PHP password hashing functions.
 - Prepared statements are used for database queries.
 - Session-based authentication protects user-specific resources.
-- CSRF tokens help protect state-changing requests.
 - Server-side validation prevents invalid data submission.
 - Database constraints maintain data integrity.
 - Users can access only their own financial records.
